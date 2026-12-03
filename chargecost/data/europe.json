@@ -1,0 +1,18 @@
+{
+  "countries": [
+    {
+      "code": "uk", "name": "United Kingdom", "lang": "en", "currency": "GBP", "locale": "en-GB",
+      "distanceUnit": "mi", "pricePerKwh": 0.3269,
+      "priceSource": "Ofgem energy price cap, average Direct Debit unit rate for 1 January – 31 March 2027",
+      "fuelPrice": 1.5922, "fuelSource": "RAC UK average petrol price, 24 November 2026",
+      "defaultDistance": 7000, "defaultEconomy": 45, "economyUnit": "mpg (UK)"
+    },
+    {
+      "code": "de", "name": "Deutschland", "lang": "de", "currency": "EUR", "locale": "de-DE",
+      "distanceUnit": "km", "pricePerKwh": 0.3869,
+      "priceSource": "Eurostat, durchschnittlicher Haushaltsstrompreis Deutschland, 2. Halbjahr 2025 (inkl. Steuern und Abgaben)",
+      "fuelPrice": 1.939, "fuelSource": "ADAC, Monatsdurchschnitt Super E10, November 2026",
+      "defaultDistance": 12000, "defaultEconomy": 7, "economyUnit": "l/100 km"
+    }
+  ]
+}
