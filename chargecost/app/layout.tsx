@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import Script from "next/script";
 import "@fontsource-variable/bricolage-grotesque";
 import "@fontsource-variable/public-sans";
 import "./globals.css";
@@ -20,8 +19,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en">
       <head>
+        {ADSENSE_CLIENT && <meta name="google-adsense-account" content={ADSENSE_CLIENT} />}
         {ADSENSE_CLIENT && (
-          <Script async strategy="afterInteractive" crossOrigin="anonymous"
+          // Plain script tag so the AdSense site verifier finds it in the HTML.
+          // eslint-disable-next-line @next/next/no-sync-scripts
+          <script async crossOrigin="anonymous"
             src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}`} />
         )}
       </head>
