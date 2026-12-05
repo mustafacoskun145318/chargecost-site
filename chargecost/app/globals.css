@@ -118,3 +118,14 @@ footer.site p{margin:8px 0}
   th,td{padding:10px 10px}
 }
 @media(max-width:480px){.g2,.g3{grid-template-columns:1fr}.stat .v{font-size:24px}.calc .inputs{grid-template-columns:1fr}.quick{grid-template-columns:1fr}.display{padding:22px}}
+/* guides */
+.guide h2{margin-top:40px}
+.guide-list{max-width:68ch;padding-left:22px;font-size:17px}
+.guide-list li{margin:8px 0}
+.table-wrap{overflow-x:auto;margin:16px 0 8px}
+.guide .table-wrap table{min-width:520px}
+.cta-card{margin:36px 0;background:var(--soft);border-color:#C9D7FF;max-width:760px}
+.btn{display:inline-block;background:var(--electric);color:#fff;font-weight:700;padding:12px 20px;border-radius:12px}
+.btn:hover{text-decoration:none;background:var(--electric-ink)}
+.faq h3{font-size:19px;margin:22px 0 6px}
+.sources li{font-size:15px}
